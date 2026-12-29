@@ -20,3 +20,29 @@ LCTR claims to be the first theory in human history to construct physical time f
 
 - [論文・検証資産のリポジトリ / Paper and verification repository](https://github.com/tsuda-naoaki/lctr)
 - [Zenodo掲載版 / LCTR on Zenodo](https://doi.org/10.5281/zenodo.23207307)
+
+## HARC-PD
+
+[Zenodo · 10.5281/zenodo.25758537](https://doi.org/10.5281/zenodo.25758537)
+
+### People cooperate even if the world ends tomorrow
+
+The model generates sustained mutual cooperation with known horizons where material payoff equilibria preclude cooperation.
+
+**Reconstructing Behaviour Generation and Scientific Explanation in the Repeated Prisoner's Dilemma: The Irrelevance of the Discount Factor, the Invalidity of Conventional Experimental Tests in Humans, the Inadmissibility of Explanatory Inputs, and the Unscientific Nature of Post Hoc Explanations**
+
+
+### 明日世界が終わっても人々は協力する
+
+従来の物質的利得に基づく均衡では協力を支持できない条件でも、双方が終期を知る対戦でこのモデルは相互協力を成立・持続させる。
+
+**反復囚人のジレンマにおける行動生成と科学的説明の再構築　割引率の無意味性、従来の人間実験の非妥当性、説明入力の不適格性と事後説明の非科学性**
+
+
+| 内容 / Content | 日本語 | English |
+|---|---|---|
+| 論文と要旨 / Paper and abstract | [日本語原典](https://tsuda-naoaki.github.io/harc-pd/) | [Official translation](https://tsuda-naoaki.github.io/harc-pd/en.html) |
+| 全文 / Full paper | [PDF · 91頁](https://tsuda-naoaki.github.io/harc-pd/files/harc_pd_jp.pdf) | [PDF · 86 pages](https://tsuda-naoaki.github.io/harc-pd/files/harc_pd_en.pdf) |
+| 再現資料 / Reproducibility | [計算と原証](https://tsuda-naoaki.github.io/harc-pd/#reproduce) | [Computation and evidence](https://tsuda-naoaki.github.io/harc-pd/en.html#reproduce) |
+
+[論文と再現資料のリポジトリ / Paper and reproducibility repository](https://github.com/tsuda-naoaki/harc-pd)
